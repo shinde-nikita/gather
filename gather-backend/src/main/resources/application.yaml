@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: gather-backend
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/gather
+    username: postgres
+    password: niks
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: false
